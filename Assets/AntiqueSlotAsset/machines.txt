@@ -1,0 +1,20 @@
+horizontal wide:
+01hw_Slot_3x5_W20_EW
+02hw_Slot_3x5_W243_EW
+03hw_Slot_3x5_W20_HEW
+04hw_Slot_3x3_W20_HEW
+05hw_Slot_3x5_W20_H
+06hw_Slot_3x5_CW243_EW
+07hw_Slot_3x5_CW243_EWMS
+
+horizontal
+01h_Slot_3x5_W20_EW
+02h_Slot_3x5_W20_EW
+
+vertical wide
+01vw_Slot_3x5_W20_EW
+02vw_Slot_3x3_W20_EW
+
+vertical
+01v_Slot_3x5_W20_EW
+02v_Slot_3x3_W20_EW
